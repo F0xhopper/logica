@@ -1,7 +1,7 @@
 {
   "title": "logica",
   "year": "2026",
-  "order": 70,
+  "order": 90,
   "summary": "argument mapping tool. paste an essay, article, or debate and watch it stream into an interactive map of claims, premises, evidence, and objections. quotes the model can't locate in the source get flagged.",
   "outcome": "every node anchored to a quote",
   "stack": ["typescript", "react", "react flow", "hono", "claude api"],
